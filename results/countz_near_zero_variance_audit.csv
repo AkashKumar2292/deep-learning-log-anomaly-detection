@@ -1,0 +1,3 @@
+Variant,Excluded dims,Threshold,Max test score,AUC,AP,F1,Precision,Recall
+"Count Z (OOV-neutral, current)",1,141.3431,20000.0,0.4484,0.2864,0.3366,0.7423,0.2176
+Count Z (OOV + near-zero-var excluded),44,141.3431,1676.5641,0.3179,0.0847,0.0323,0.1893,0.0176
