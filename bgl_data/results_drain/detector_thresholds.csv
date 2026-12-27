@@ -1,0 +1,7 @@
+model,threshold_percentile,threshold
+Standard LSTM AE,99,4.507708549499512
+OOV-Robust LSTM AE,99,3.850811004638672
+Event Rarity,99,16.302960221550038
+Bigram Transition,99,11.102078305151196
+Count Z-Score,99,20000.0
+Count Z-Score (OOV-neutral),99,141.34312438964844
