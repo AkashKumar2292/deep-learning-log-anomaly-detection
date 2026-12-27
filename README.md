@@ -100,7 +100,6 @@ Existing checkpoints are loaded instead of retrained.
 └── bgl_data/
     ├── checkpoints/          # Regex checkpoints
     ├── checkpoints_drain/    # Drain checkpoints and results_tables/
-    ├── results/
     ├── results_drain/
     └── results_regex/
 ```
